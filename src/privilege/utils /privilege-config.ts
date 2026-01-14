@@ -1,0 +1,15 @@
+export const RolesAndPrivileges = {
+  VIEW_DASHBOARD: "VIEW_DASHBOARD",
+  VIEW_AR_AGING: "VIEW_AR_AGING",
+  VIEW_CUSTOMERS: "VIEW_CUSTOMERS",
+  VIEW_PRODUCTS: "VIEW_PRODUCTS",
+  VIEW_ORDERS: "VIEW_ORDERS",
+  VIEW_INVOICES: "VIEW_INVOICES",
+  VIEW_INVENTORY: "VIEW_INVENTORY",
+  VIEW_ANALYTICS: "VIEW_ANALYTICS",
+  VIEW_SETTINGS: "VIEW_SETTINGS",
+  VIEW_TEAM_MEMBERS: "VIEW_TEAM_MEMBERS",
+} as const;
+
+export type RolesAndPrivilegeRegistry =
+  (typeof RolesAndPrivileges)[keyof typeof RolesAndPrivileges];
